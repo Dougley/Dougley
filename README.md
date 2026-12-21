@@ -1,8 +1,9 @@
-### Hey :wave:
+<a href="https://dougley.com"><img src="banner.jpg" alt="Dougley, painted in white on a wall of torn red posters" width="100%"></a>
 
-- :man_technologist: Registered self-employed
-- :detective: Currently looking for a new challenge, check [LinkedIn](https://www.linkedin.com/in/remco-jongschaap)
-- :robot: Lead developer of [WildBeast](https://github.com/TheSharks/WildBeast)
-- :earth_africa: Lead developer and owner of [@TheSharks](https://github.com/TheSharks)
-- :mailbox: [twitter.com/Dougley](https://twitter.com/Dougley), [hey@dougley.com](mailto:hey+gh@dougley.com)
+Hey, I'm Remco. Dougley is the internet name.
 
+I'm a software engineer in the Netherlands with ten-plus years of arguing with computers and mostly winning. I make them less annoying. If something takes a second to answer, I want to know where that second went.
+
+I'm looking for my next team. If yours ships things and argues about loading spinners, we'll get along.
+
+[dougley.com](https://dougley.com) / [Blog](https://dougley.com/blog/) / [LinkedIn](https://www.linkedin.com/in/remco-j/) / [Bluesky](https://bsky.app/profile/dougley.com) / [hey@dougley.com](mailto:hey+gh@dougley.com)
