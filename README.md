@@ -1,20 +1,9 @@
-### Hey, I'm Remco
+<a href="https://dougley.com"><img src="banner.jpg" alt="Dougley, painted in white on a wall of torn red posters" width="100%"></a>
 
-Dougley is the internet name. I'm a software engineer in the Netherlands, and I make computers less annoying.
+Hey, I'm Remco. Dougley is the internet name.
 
-#### Things I made
+I'm a software engineer in the Netherlands with ten-plus years of arguing with computers and mostly winning. I make them less annoying. If something takes a second to answer, I want to know where that second went.
 
-- [KlikFactuur](https://klikfactuur.com): invoicing for Dutch freelancers who went freelance to do literally anything other than invoicing. It's live.
-- [Frugal](https://github.com/Dougley/frugal): giveaways for Discord servers, built for the moment thousands of people hit the same button at once. Still in staging.
-- [WildBeast](https://github.com/TheSharks/WildBeast): a Discord bot you run yourself, from [@TheSharks](https://github.com/TheSharks).
+I'm looking for my next team. If yours ships things and argues about loading spinners, we'll get along.
 
-#### Writing
-
-- [The Orchestrator Roundabout](https://dougley.com/blog/the-orchestrator-roundabout/): Rancher, Komodo, k3s, and back to Docker Compose.
-- [The site is red now](https://dougley.com/blog/the-red-poster-redesign/): how the new dougley.com is built.
-
-The rest is on [the blog](https://dougley.com/blog/).
-
-#### Say hey
-
-I'm looking for my next team. Mail [hey@dougley.com](mailto:hey+gh@dougley.com), or find me on [LinkedIn](https://www.linkedin.com/in/remco-j/) and [Bluesky](https://bsky.app/profile/dougley.com). My PGP key is [here](https://dougley.com/pgp_keys.asc).
+[dougley.com](https://dougley.com) / [Blog](https://dougley.com/blog/) / [LinkedIn](https://www.linkedin.com/in/remco-j/) / [Bluesky](https://bsky.app/profile/dougley.com) / [hey@dougley.com](mailto:hey+gh@dougley.com)
